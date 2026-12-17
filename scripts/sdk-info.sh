@@ -55,6 +55,10 @@ case $SWIFT_VERSION in
     SDK_ID="swift-6.4.3-RELEASE_android"
     SDK_URL="https://download.swift.org/swift-6.4.3-release/android-sdk/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE_android.artifactbundle.tar.gz"
     SDK_CHECKSUM="a78839edf4ec161e03b9f1e22a0ef94e565ece3f3ce5c03e3c79246c6b71f0a9" ;;
+  6.4.4)
+    SDK_ID="swift-6.4.4-RELEASE_android"
+    SDK_URL="https://download.swift.org/swift-6.4.4-release/android-sdk/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE_android.artifactbundle.tar.gz"
+    SDK_CHECKSUM="02cbb6152920de71709c135d21e4b6797ee136825f834ed68396246f4a20f770" ;;
   *)
     echo "⛔️ Error: Unhandled Swift version: $SWIFT_VERSION. Please update script with URL and checksum for this version."
     exit 1 ;;
